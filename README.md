@@ -1,7 +1,7 @@
 # Discord Age Verification Bypass
 
 # NOTICE
-This code no longer works. From what I have observed, Discords back end has changed to disallow users in an unconfirmed age group from accessing NSFW content regardless of what build they're on. Because of these changes, I would be surprised if any script similar to this could possibly exist for bypassing the restrictions - though I'd love to be proven wrong. I will likely not be pursuing further research on this as I have no personal motivation to. If you are someone with sufficient knowledge in this and a need for a bypass, start a discussion and I'll try to help if I see it. I don't know how long this hasn't been working and I apologize for only noticing now.
+This code no longer works. From what I have observed, Discords back end has changed to disallow users in an unconfirmed age group from accessing NSFW content regardless of what build they're on. Because of these changes, I would be surprised if any script similar to this could possibly exist for bypassing the restrictions. I will likely not be pursuing further research on this as I have no personal motivation to. If you are someone with sufficient knowledge in this and a need for a bypass, start a discussion and I'll try to help if I see it. I don't know how long this hasn't been working and I apologize for only noticing now.
 
 # IMPORTANT UPDATE!
 Fixed a bug where attempting to join a NSFW server with the code active would result in the account being temporarily limited. Though this has been fixed, you will still need to paste the code again upon joining the server to access the channels. **DO NOT USE THE OLD CODE IF YOU STILL HAVE IT!!**
